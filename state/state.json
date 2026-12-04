@@ -42,7 +42,7 @@
     "link:f52f48e1db8d09117795",
     "link:f6d9d2aaef1ace5ffc50"
   ],
-  "last_successful_check": "2026-12-03T09:01:49.413159+00:00",
+  "last_successful_check": "2026-12-04T15:57:05.912434+00:00",
   "scheduled": [
     {
       "due": "2026-12-10",
@@ -58,6 +58,22 @@
       "source_id": "publiseringskalender",
       "source_title": "Udirs publiseringskalender",
       "title": "Statistikk: Fakta om grunnskolen",
+      "url": "https://www.udir.no/kalender/Publiseringer/"
+    },
+    {
+      "due": "2027-01-15",
+      "key": "calendar:2027-01-15:talis starting strong 2024 - dybderapport barnehage",
+      "source_id": "publiseringskalender",
+      "source_title": "Udirs publiseringskalender",
+      "title": "TALIS starting Strong 2024 - dybderapport barnehage",
+      "url": "https://www.udir.no/kalender/Publiseringer/"
+    },
+    {
+      "due": "2027-01-28",
+      "key": "calendar:2027-01-28:spørsmål til barnehage-norge",
+      "source_id": "publiseringskalender",
+      "source_title": "Udirs publiseringskalender",
+      "title": "Spørsmål til Barnehage-Norge",
       "url": "https://www.udir.no/kalender/Publiseringer/"
     }
   ]
