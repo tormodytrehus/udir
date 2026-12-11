@@ -7,6 +7,7 @@
   ],
   "emitted_topics": [
     "barnehage:2026",
+    "elevundersokelsen:2026",
     "fravaer:2026",
     "nasjonale-prover:2026"
   ],
@@ -18,6 +19,7 @@
     "link:0ef5b8d9ec6bf36a5c08",
     "link:13207807dae51ed3d89b",
     "link:14af0c5b01d225b4ad59",
+    "link:1ca57aa7777714f85168",
     "link:2636465d8ce54ed82953",
     "link:2bd0480a2bf780e0bd14",
     "link:2e07bcf1d58824d656e9",
@@ -35,6 +37,7 @@
     "link:8b4dbc400bba34c38f83",
     "link:907d03215f811660707f",
     "link:943a10ea0afcbeebd750",
+    "link:ba346f9d90b6132579b6",
     "link:c3df89d75cd244c5ac76",
     "link:c4ee643436734fe22341",
     "link:c531d34108df3938cd52",
@@ -42,16 +45,8 @@
     "link:f52f48e1db8d09117795",
     "link:f6d9d2aaef1ace5ffc50"
   ],
-  "last_successful_check": "2026-12-09T22:26:26.907740+00:00",
+  "last_successful_check": "2026-12-11T00:09:57.784575+00:00",
   "scheduled": [
-    {
-      "due": "2026-12-10",
-      "key": "calendar:2026-12-10:statistikk: offentlig publisering av resultat fra elevundersøkelsen",
-      "source_id": "publiseringskalender",
-      "source_title": "Udirs publiseringskalender",
-      "title": "Statistikk: Offentlig publisering av resultat fra Elevundersøkelsen",
-      "url": "https://www.udir.no/kalender/Publiseringer/"
-    },
     {
       "due": "2026-12-17",
       "key": "calendar:2026-12-17:statistikk: fakta om grunnskolen",
