@@ -3,12 +3,14 @@
     "calendar:2026-10-13:rapport: beregning av nasjonale satser barnehage",
     "calendar:2026-10-14:statistikk: fravær i grunnskolen",
     "calendar:2026-11-10:rapport: kartlegging, kvalitetsvurdering og analyse av utviklingen i nordisk barnehageforskning (nb-ecec)",
-    "calendar:2026-11-12:statistikk: nasjonale prøver"
+    "calendar:2026-11-12:statistikk: nasjonale prøver",
+    "calendar:2026-12-17:statistikk: fakta om grunnskolen"
   ],
   "emitted_topics": [
     "barnehage:2026",
     "elevundersokelsen:2026",
     "fravaer:2026",
+    "grunnskolefakta:2026",
     "nasjonale-prover:2026"
   ],
   "initialized": true,
@@ -37,6 +39,7 @@
     "link:8b4dbc400bba34c38f83",
     "link:907d03215f811660707f",
     "link:943a10ea0afcbeebd750",
+    "link:9ba64323dd8c72a318e2",
     "link:ba346f9d90b6132579b6",
     "link:c3df89d75cd244c5ac76",
     "link:c4ee643436734fe22341",
@@ -45,16 +48,8 @@
     "link:f52f48e1db8d09117795",
     "link:f6d9d2aaef1ace5ffc50"
   ],
-  "last_successful_check": "2026-12-16T17:57:17.160401+00:00",
+  "last_successful_check": "2026-12-17T14:21:25.628496+00:00",
   "scheduled": [
-    {
-      "due": "2026-12-17",
-      "key": "calendar:2026-12-17:statistikk: fakta om grunnskolen",
-      "source_id": "publiseringskalender",
-      "source_title": "Udirs publiseringskalender",
-      "title": "Statistikk: Fakta om grunnskolen",
-      "url": "https://www.udir.no/kalender/Publiseringer/"
-    },
     {
       "due": "2027-01-15",
       "key": "calendar:2027-01-15:talis starting strong 2024 - dybderapport barnehage",
