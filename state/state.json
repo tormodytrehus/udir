@@ -48,7 +48,7 @@
     "link:f52f48e1db8d09117795",
     "link:f6d9d2aaef1ace5ffc50"
   ],
-  "last_successful_check": "2026-12-18T13:52:06.531128+00:00",
+  "last_successful_check": "2026-12-21T16:51:51.444963+00:00",
   "scheduled": [
     {
       "due": "2027-01-15",
@@ -64,6 +64,22 @@
       "source_id": "publiseringskalender",
       "source_title": "Udirs publiseringskalender",
       "title": "Spørsmål til Barnehage-Norge",
+      "url": "https://www.udir.no/kalender/Publiseringer/"
+    },
+    {
+      "due": "2027-02-17",
+      "key": "calendar:2027-02-17:statistikk: analyse av foreldreundersøkelsen i barnehage",
+      "source_id": "publiseringskalender",
+      "source_title": "Udirs publiseringskalender",
+      "title": "Statistikk: Analyse av foreldreundersøkelsen i barnehage",
+      "url": "https://www.udir.no/kalender/Publiseringer/"
+    },
+    {
+      "due": "2027-02-17",
+      "key": "calendar:2027-02-17:statistikk: fakta om barnehager 2026",
+      "source_id": "publiseringskalender",
+      "source_title": "Udirs publiseringskalender",
+      "title": "Statistikk: Fakta om barnehager 2026",
       "url": "https://www.udir.no/kalender/Publiseringer/"
     }
   ]
